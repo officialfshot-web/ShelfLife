@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ShelfLife</string>
+    <string name="channel_name">Expiry Alerts</string>
+    <string name="channel_description">Get notified when items are about to expire</string>
+</resources>
